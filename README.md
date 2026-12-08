@@ -1,6 +1,6 @@
 # Hey there! 👋
 
-I'm Anthony, an engineer passionate about complex systems and advanced technologies.
+I'm, an engineer passionate about complex systems and advanced technologies.
 
 I'm particularly interested in understanding, designing, and developing sophisticated systems that solve challenging technical problems.
 
