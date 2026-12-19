@@ -1,22 +1,12 @@
-# Hey there! 👋
+## Hi, I'm KnowledgeDock
 
-I'm, an engineer passionate about complex systems and advanced technologies.
+I build computer-vision systems and test them honestly: calibrated probabilities, out-of-distribution checks and pre-registered experiments.
 
-I'm particularly interested in understanding, designing, and developing sophisticated systems that solve challenging technical problems.
+### Projects
+- **[Object-Recognition](https://github.com/freeknowledge2/Object-Recognition)**: ConvNeXt-Tiny classifier, 98.95% on STL-10, says "unknown" for out-of-class images ([live demo](https://huggingface.co/spaces/jd73ydjia/stl10-object-recognition))
+- **[dmgcd](https://github.com/freeknowledge2/dmgcd)**: pre-registered research on building-damage mapping from optical + SAR, closed with a negative result
 
-### Areas of Interest
-- Artificial Intelligence & Machine Learning
-- Advanced Software Engineering & System Architecture
-- Computer Vision & Intelligent Systems
-- Quantitative Systems & Algorithmic Development
-- Aerospace & Emerging Technologies
+### Interests
+Computer vision, remote sensing, model calibration, reproducible research.
 
-I enjoy exploring complex technical concepts, experimenting with new approaches, and building software-driven solutions.
-
-### A Few Things About Me
-- I value technical depth and well-engineered solutions.
-- I'm interested in understanding how complex systems work.
-- I enjoy independent research and continuous learning.
-
-
-Always exploring. Always building. 🚀
+Always exploring. Always building.
